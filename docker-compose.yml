@@ -1,0 +1,11 @@
+services:
+  monitor-app:
+    build: .
+    container_name: project12_monitor
+    stdin_open: true
+    tty: true
+    # ALLOW WEB ACCESS
+    ports:
+      - "8080:8080"
+    volumes:
+      - .:/app
